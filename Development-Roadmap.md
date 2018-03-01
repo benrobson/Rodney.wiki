@@ -32,6 +32,12 @@
 - [ ] 4.9 Send a direct message to the user when they have been kicked.
 - [ ] 4.10 Send a direct message to the user when they have been banned.
 - [ ] 4.11 Send a direct message to the user when they have been temporarily muted.
+- [ ] 4.12 Integrate error embeds into the Report Command.
+- [ ] 4.12 Integrate error embeds into the Warn Command.
+- [ ] 4.12 Integrate error embeds into the Kick Command.
+- [ ] 4.12 Integrate error embeds into the Ban Command.
+- [ ] 4.12 Integrate error embeds into the Unban Command.
+- [ ] 4.12 Integrate error embeds into the Purge Command.
 
 #### 5. Console Logging
 - [ ] 5.1 Log from console when a user joins a guild.
