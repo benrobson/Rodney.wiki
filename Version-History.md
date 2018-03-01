@@ -9,5 +9,12 @@
 - Create a Temporary Mute Command [Task 4.7]
 - Create a Report Command [Task 4.7]
 - Create a Kick Command [Task 4.3]
-
-- [x] 4.4 Create a Ban Command.
+- Create a Ban Command  [Task 4.4]
+- Allow the user to insert a token for the bot [Task 7.1]
+- Allow the user to insert a prefix for the bot [Task 7.2]
+- Allow the user to insert their Discord id as the Bot Administrator [Task 7.3]
+- Allow the embed colour for plain embeds to be customisable [Task 7.4]
+- Allow the embed colour for report embeds to be customisable [Task 7.5]
+- Allow the embed colour for error embeds to be customisable [Task 7.6]
+- Allow the embed colour for mute embeds to be customisable [Task 7.7]
+- Allow the embed colour for ban embeds to be customisable [Task 7.8]
