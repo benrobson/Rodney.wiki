@@ -1,5 +1,5 @@
 #### 1. Main
-- [ ] 1.0 Create the Bot Framework.
+- [x] 1.0 Create the Bot Framework.
 - [x] 1.1 Create a basic command handler.
 - [ ] 1.2 Split Commands and Guild Events into a separate folder.
 
@@ -13,8 +13,8 @@
 - [ ] 2.7 Display notification when a user has been unbanned.
 
 #### 3. Commands
-- [ ] 3.1 Create a command to display information about the bot.
-- [ ] 3.2 Create a command to display information about a user.
+- [x] 3.1 Create a command to display information about the bot.
+- [x] 3.2 Create a command to display information about a user.
 - [x] 3.3 Create a command to display information about the development roadmap and a link to this page.
 - [ ] 3.4 Create a command to change the prefix of the bot.
 
