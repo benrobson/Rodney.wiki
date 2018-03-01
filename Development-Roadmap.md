@@ -23,10 +23,17 @@
  - *Needs to be tested in a public server*
 - [ ] 4.2 Create a Warn Command.
 - [ ] 4.3 Create a Kick Command.
+ - *Needs to be tested in a public server*
 - [ ] 4.4 Create a Ban Command.
-- [ ] 4.5 Create a Unban Command.
+ - *Needs to be tested in a public server*
+- [ ] 4.5 Create an Unban Command.
 - [ ] 4.6 Create a Purge Command to delete messages in a channel, in bulk.
 - [ ] 4.7 Create a Temporary Mute Command.
+ - *Needs to be tested in a public server*
+- [ ] 4.8 Send a direct message to the user when they have been warned.
+- [ ] 4.9 Send a direct message to the user when they have been kicked.
+- [ ] 4.10 Send a direct message to the user when they have been banned.
+- [ ] 4.11 Send a direct message to the user when they have been temporarily muted.
 
 #### 5. Console Logging
 - [ ] 5.1 Log from console when a user joins a guild.
