@@ -1,6 +1,6 @@
 #### 1. Main
 - [ ] 1.0 Create the Bot Framework.
-- [ ] 1.1 Create a basic command handler.
+- [x] 1.1 Create a basic command handler.
 - [ ] 1.2 Split Commands and Guild Events into a separate folder.
 
 #### 2. Guild Events (mostly in #audit-log)
