@@ -9,3 +9,5 @@
 - Create a Temporary Mute Command [Task 4.7]
 - Create a Report Command [Task 4.7]
 - Create a Kick Command [Task 4.3]
+
+- [x] 4.4 Create a Ban Command.
