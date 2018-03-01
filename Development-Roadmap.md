@@ -19,7 +19,8 @@
 - [ ] 3.4 Create a command to change the prefix of the bot.
 
 #### 4. Moderation
-- [ ] 4.1 Create a Report Command. *needs to be tested in public space*
+- [ ] 4.1 Create a Report Command.
+ - *Needs to be tested in a public server*
 - [ ] 4.2 Create a Warn Command.
 - [ ] 4.3 Create a Kick Command.
 - [ ] 4.4 Create a Ban Command.
