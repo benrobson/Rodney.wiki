@@ -7,9 +7,9 @@
 - [ ] 2.1 Display notification when a user joins a guild.
 - [ ] 2.2 Display notification when a user leaves a guild.
 - [ ] 2.3 Display notification when a user has been warned.
-- [ ] 2.4 Display notification when a user has been reported.
-- [ ] 2.5 Display notification when a user has been kicked.
-- [ ] 2.6 Display notification when a user has been banned.
+- [x] 2.4 Display notification when a user has been reported.
+- [x] 2.5 Display notification when a user has been kicked.
+- [x] 2.6 Display notification when a user has been banned.
 - [ ] 2.7 Display notification when a user has been unbanned.
 - [x] 2.8 Display notification when a user has been temporarily muted.
 - [x] 2.9 Display notification when a user has been unmuted.
