@@ -18,3 +18,6 @@
 - Allow the embed colour for error embeds to be customisable [Task 7.6]
 - Allow the embed colour for mute embeds to be customisable [Task 7.7]
 - Allow the embed colour for ban embeds to be customisable [Task 7.8]
+- Display notification when a user has been reported [Task 2.4]
+- Display notification when a user has been kicked [Task 2.5]
+- Display notification when a user has been banned [Task 2.6]
