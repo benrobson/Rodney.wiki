@@ -11,6 +11,8 @@
 - [ ] 2.5 Display notification when a user has been kicked.
 - [ ] 2.6 Display notification when a user has been banned.
 - [ ] 2.7 Display notification when a user has been unbanned.
+- [x] 2.8 Display notification when a user has been temporarily muted.
+- [x] 2.9 Display notification when a user has been unmuted.
 
 #### 3. Commands
 - [x] 3.1 Create a command to display information about the bot.
@@ -20,16 +22,15 @@
 
 #### 4. Moderation
 - [ ] 4.1 Create a Report Command.
- - *Needs to be tested in a public server*
+ - *Needs to be tested on a public server*
 - [ ] 4.2 Create a Warn Command.
 - [ ] 4.3 Create a Kick Command.
- - *Needs to be tested in a public server*
+ - *Needs to be tested on a public server*
 - [ ] 4.4 Create a Ban Command.
- - *Needs to be tested in a public server*
+ - *Needs to be tested on a public server*
 - [ ] 4.5 Create an Unban Command.
 - [ ] 4.6 Create a Purge Command to delete messages in a channel, in bulk.
-- [ ] 4.7 Create a Temporary Mute Command.
- - *Needs to be tested in a public server*
+- [x] 4.7 Create a Temporary Mute Command.
 - [ ] 4.8 Send a direct message to the user when they have been warned.
 - [ ] 4.9 Send a direct message to the user when they have been kicked.
 - [ ] 4.10 Send a direct message to the user when they have been banned.
