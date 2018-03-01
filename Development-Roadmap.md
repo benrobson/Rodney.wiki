@@ -56,6 +56,9 @@
 - [ ] 6.7 setActivity changes to LIVE when a streamer goes live, it will make a link to a stream that is live.
 - [ ] 6.8 If a new version of the bot is ready to use and the user is `OUT OF DATE` it will alert them on startup via console and a message in the #audit-log channel.
 - [ ] 6.9 Implement a swear filter.
+- [ ] 6.10 Implement a Discord Invite detector, whenever a Discord invite is sent, the bot will:
+ - Delete the message
+ - Warn the user for advertising
 
 #### 7. Issues
 - [ ] 7.1 Allow embeds to work in `return` to beautify error messages.
