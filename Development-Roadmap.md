@@ -24,8 +24,7 @@
 - [x] 4.1 Create a Report Command.
 - [ ] 4.2 Create a Warn Command.
 - [x] 4.3 Create a Kick Command.
-- [ ] 4.4 Create a Ban Command.
- - *Needs to be tested on a public server*
+- [x] 4.4 Create a Ban Command.
 - [ ] 4.5 Create an Unban Command.
 - [ ] 4.6 Create a Purge Command to delete messages in a channel, in bulk.
 - [x] 4.7 Create a Temporary Mute Command.
