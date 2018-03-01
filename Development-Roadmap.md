@@ -43,6 +43,8 @@
 - [ ] 5.6 Log from console when a user has been banned.
 - [ ] 5.7 Log from console when a user has been unbanned.
 - [ ] 5.8 Modify and make a professional and cleaner ready event.
+- [ ] 5.9 Log from console when a user has been muted.
+- [ ] 5.10 Log from console when a user has been unmuted.
 
 #### 6. Future Features
 - [ ] 6.1 Introduce a database.
