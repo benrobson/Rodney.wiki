@@ -24,6 +24,7 @@
 - [ ] 4.3 Create a Kick Command.
 - [ ] 4.4 Create a Ban Command.
 - [ ] 4.5 Create a Unban Command.
+- [ ] 4.6 Create a Purge Command to delete messages in a channel, in bulk.
 
 #### 5. Console Logging
 - [ ] 5.1 Log from console when a user joins a guild.
@@ -33,7 +34,7 @@
 - [ ] 5.5 Log from console when a user has been kicked.
 - [ ] 5.6 Log from console when a user has been banned.
 - [ ] 5.7 Log from console when a user has been unbanned.
-- [ ] 5.8 Modify and make a professional and more cleaner ready event.
+- [ ] 5.8 Modify and make a professional and cleaner ready event.
 
 #### 6. Future Features
 - [ ] 6.1 Introduce a database.
