@@ -26,6 +26,7 @@
 - [ ] 4.4 Create a Ban Command.
 - [ ] 4.5 Create a Unban Command.
 - [ ] 4.6 Create a Purge Command to delete messages in a channel, in bulk.
+- [ ] 4.7 Create a Temporary Mute Command.
 
 #### 5. Console Logging
 - [ ] 5.1 Log from console when a user joins a guild.
