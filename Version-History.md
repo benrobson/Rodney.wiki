@@ -7,3 +7,4 @@
 - Display notification when a user has been temporarily muted. [Task 2.8]
 - Display notification when a user has been unmuted. [Task 2.9]
 - Create a Temporary Mute Command. [Task 4.7]
+
