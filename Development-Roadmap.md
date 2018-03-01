@@ -21,11 +21,9 @@
 - [ ] 3.4 Create a command to change the prefix of the bot.
 
 #### 4. Moderation
-- [ ] 4.1 Create a Report Command.
- - *Needs to be tested on a public server*
+- [x] 4.1 Create a Report Command.
 - [ ] 4.2 Create a Warn Command.
-- [ ] 4.3 Create a Kick Command.
- - *Needs to be tested on a public server*
+- [x] 4.3 Create a Kick Command.
 - [ ] 4.4 Create a Ban Command.
  - *Needs to be tested on a public server*
 - [ ] 4.5 Create an Unban Command.
@@ -61,5 +59,17 @@
  - Delete the message
  - Warn the user for advertising
 
-#### 7. Issues
-- [ ] 7.1 Allow embeds to work in `return` to beautify error messages.
+#### 7. Configuration
+- [x] 7.1 Allow the user to insert a token for the bot.
+- [x] 7.2 Allow the user to insert a prefix for the bot.
+- [x] 7.3 Allow the user to insert their Discord id as the Bot Administrator.
+- [x] 7.4 Allow the embed colour for plain embeds to be customisable.
+- [x] 7.5 Allow the embed colour for report embeds to be customisable.
+- [x] 7.6 Allow the embed colour for error embeds to be customisable.
+- [x] 7.7 Allow the embed colour for mute embeds to be customisable.
+- [x] 7.8 Allow the embed colour for ban embeds to be customisable.
+- [ ] 7.9 Allow the embed colour for kick embeds to be customisable.
+- [ ] 7.10 Allow the embed colour for warn embeds to be customisable.
+
+#### 8. Issues
+- [ ] 8.1 Allow embeds to work in `return` to beautify error messages.
