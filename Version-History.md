@@ -21,3 +21,5 @@
 - Display notification when a user has been reported [Task 2.4]
 - Display notification when a user has been kicked [Task 2.5]
 - Display notification when a user has been banned [Task 2.6]
+- Create a command to add a role to a user [Task 3.5]
+- Create a command to remove a role to a user [Task 3.6]
