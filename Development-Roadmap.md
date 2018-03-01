@@ -19,6 +19,8 @@
 - [x] 3.2 Create a command to display information about a user.
 - [x] 3.3 Create a command to display information about the development roadmap and a link to this page.
 - [ ] 3.4 Create a command to change the prefix of the bot.
+- [x] 3.5 Create a command to add a role to a user.
+- [x] 3.6 Create a command to remove a role to a user.
 
 #### 4. Moderation
 - [x] 4.1 Create a Report Command.
