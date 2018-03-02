@@ -29,3 +29,4 @@
 - Added warn command.
 - Warn command has an automatic escalation system.
 - Added the Warning/Automatic Escalation System.
+- Split Commands into a separate folder [Task 1.2]
