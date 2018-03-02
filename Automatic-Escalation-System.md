@@ -1,5 +1,5 @@
 # Introduction
-One of the new things that have been added in Version one of the bot is the `warn` command.
+One of the new things that have been added in Beta Version 1 of the bot is the `warn` command.
 Every time when the warn command is used, the user will get a `point` stored in the .json file `warnings.json`.
 If the user is warned enough times, the bot will Automatically Punish them.
 
