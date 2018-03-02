@@ -1,3 +1,6 @@
+### Beta Version 2 (bv.2)
+- Information Here
+
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
 - Create a basic command handler [Task 1.1]
@@ -30,6 +33,3 @@
 - Added the Warning/Automatic Escalation System.
 - Split Commands into a separate folder [Task 1.2]
 - Development Roadmap on wiki has been discontinued and will be using the [issue tracker](https://github.com/shadowolfyt/RodneyTheDiscordBot/issues).
-
-### Beta Version 2 (bv.2)
-- Information Here
