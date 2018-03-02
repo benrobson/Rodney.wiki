@@ -2,6 +2,7 @@
 - [x] 1.0 Create the Bot Framework.
 - [x] 1.1 Create a basic command handler.
 - [ ] 1.2 Split Commands and Guild Events into a separate folder.
+- [ ] 1.3 Split Commands and Guild Events into a separate folder.
 
 #### 2. Guild Events (mostly in #audit-log)
 - [ ] 2.1 Display notification when a user joins a guild.
