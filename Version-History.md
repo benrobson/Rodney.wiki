@@ -1,4 +1,4 @@
-### Beta Version 1
+### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
 - Create a basic command handler [Task 1.1]
 - Create a command to display information about the development roadmap and a link to this page [Task 3.3]
