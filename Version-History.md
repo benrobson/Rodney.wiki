@@ -23,7 +23,7 @@
 - Display notification when a user has been banned [Task 2.6]
 - Create a command to add a role to a user [Task 3.5]
 - Create a command to remove a role to a user [Task 3.6]
-- Changed the way how the Development Roadmap and Version History works.
+#### Once all Roadmap Tasks have been completed, roadmap will merge to Version History.
 - Removed the .example config file to use normal config.json file.
 - Moved token out of config.json and into it's own token.json file for Development Purposes.
 - Added warn command.
