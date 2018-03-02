@@ -14,4 +14,7 @@ This is how the Automatic Punishment System will work at this present time:
 Number of Warnings: | Punishment: 
 ------------- | -------------
 2 | User will be Muted for 5 minutes
-4 | User will be kicked from the guild/server
+3 | User will be Muted for 15 minutes
+4 | User will be Muted for 1 hour
+5 | User will be kicked from the guild/server
+6 | User will be Muted for 1 day
