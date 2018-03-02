@@ -8,9 +8,9 @@ You can check a users Warning level by using the command `warnlevel @username`.
 ## Just a small note...
 At this point in time bot administrators cannot control what the punishments are, it is the default and hardcoded into the bot itself, at this point in time. Probably in future releases I will allow it to be changed.
 
-In the meantime you can stick with the normal setup by me using the default Automatic Punishment System or you can just use the normal commands manually `kick, ban, tempmute`.
+In the meantime you can stick with the normal setup by me using the default Automatic Escalation System or you can just use the normal commands manually `kick, ban, tempmute`.
 
-### Automatic Punishment System
+### Automatic Escalation System
 This is how the Automatic Punishment System will work at this present time:
 
 Number of Warnings | Punishment
