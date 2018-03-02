@@ -29,3 +29,4 @@
 - Warn command has an automatic escalation system.
 - Added the Warning/Automatic Escalation System.
 - Split Commands into a separate folder [Task 1.2]
+- Development Roadmap on wiki has been discontinued and will be using the [issue tracker](https://github.com/shadowolfyt/RodneyTheDiscordBot/issues)
