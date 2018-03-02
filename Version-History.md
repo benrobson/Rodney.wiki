@@ -26,3 +26,5 @@
 - Changed the way how the Development Roadmap and Version History works.
 - Removed the .example config file to use normal config.json file.
 - Moved token out of config.json and into it's own token.json file for Development Purposes.
+- Added warn command.
+- Warn command has an automatic escalation system.
