@@ -11,7 +11,7 @@ In the meantime you can stick with the normal setup by me using the default Auto
 ### Automatic Punishment System
 This is how the Automatic Punishment System will work at this present time:
 
-Number of Warnings: | Punishment: 
+Number of Warnings | Punishment
 ------------- | -------------
 2 | User will be Muted for 5 minutes
 3 | User will be Muted for 15 minutes
