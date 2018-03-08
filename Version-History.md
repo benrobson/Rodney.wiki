@@ -5,6 +5,7 @@
 - Make a avatar command to display the the users display picture.
 - Added a poll command [code from a previous bot]
 - Created a command to display information about the server/guild.
+- Fixed allow embeds to work in a "return" to beautify error messages.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
