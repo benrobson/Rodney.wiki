@@ -1,5 +1,8 @@
 ### Beta Version 2 (bv.2)
-- Information Here
+- Added a terminate command to allow owner to terminate an instance in a guild.
+- Change titles in embeds from .setDescription to .setTitle.
+- Allow embed colors to be customisable for some fields.
+- Make a avatar command to display the the users display picture.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
