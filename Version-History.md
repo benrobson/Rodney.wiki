@@ -3,6 +3,8 @@
 - Change titles in embeds from .setDescription to .setTitle.
 - Allow embed colors to be customisable for some fields.
 - Make a avatar command to display the the users display picture.
+- Added a poll command [code from a previous bot]
+- Created a command to display information about the server/guild.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
