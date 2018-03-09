@@ -12,6 +12,8 @@
 - Added channel create event.
 - Added channel delete event.
 - Fixed the warnlevel command to display the username, not mentioned.
+- Added a say command, a command that can send messages from the bot on your behalf.
+- Added the clear command to bulk delete messages in a channel.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
