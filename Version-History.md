@@ -6,6 +6,7 @@
 - Added a poll command [code from a previous bot]
 - Created a command to display information about the server/guild.
 - Fixed allow embeds to work in a "return" to beautify error messages.
+- Fixed the issue allowing users to create empty polls.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
