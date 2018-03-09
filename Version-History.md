@@ -11,6 +11,7 @@
 - Added user leave event.
 - Added channel create event.
 - Added channel delete event.
+- Fixed the warnlevel command to display the username, not mentioned.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
