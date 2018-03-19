@@ -1,5 +1,4 @@
 Welcome to the RodneyTheDiscordBot wiki!
 
-#### Quick Links: 
-- [Development Roadmap / Issue Tracker](https://github.com/shadowolfyt/RodneyTheDiscordBot/issues)
-- [Version History](https://github.com/shadowolfyt/RodneyTheDiscordBot/wiki/Version-History)
+##Please Note:
+If you see incorrect information on the Wiki, please open an [issue](https://github.com/shadowolfyt/RodneyTheDiscordBot/issues/new) to request a change or to suggest an addition to the Wiki.
