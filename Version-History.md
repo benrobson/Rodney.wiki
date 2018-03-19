@@ -16,12 +16,14 @@
 - Added the clear command to bulk delete messages in a channel.
 - Added a fortnite command which pulls your stats from the stat tracker site and displays in an embed.
 - Added verification level to the serverinfo command.
-- Added a URL shortener command
-- Added a fortnite command and uses the Fortnite API
-- Added additional fields to botinfo
-- Added additional fields to userinfo
-- Added a configuration page to the wiki
-- Added a help command
+- Added a URL shortener command.
+- Added a fortnite command and uses the Fortnite API.
+- Added additional fields to botinfo.
+- Added additional fields to userinfo.
+- Added a configuration page to the wiki.
+- Added a help command.
+- Allow avatar command to display mentioned users avatars.
+- Renamed clear command to purge.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
