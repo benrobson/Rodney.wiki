@@ -1,4 +1,5 @@
 ### Beta Version 2 (bv.2)
+#### In Development
 - Added a terminate command to allow owner to terminate an instance in a guild.
 - Change titles in embeds from .setDescription to .setTitle.
 - Allow embed colors to be customisable for some fields.
