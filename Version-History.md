@@ -20,6 +20,7 @@
 - Added a fortnite command and uses the Fortnite API
 - Added additional fields to botinfo
 - Added additional fields to userinfo
+- Added a configuration page to the wiki
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
