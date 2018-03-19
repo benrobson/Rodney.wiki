@@ -5,7 +5,7 @@ When you are cloning into the project and setting up the bot, you can run into t
 
 
 ### Embed Color
-Embed Area | 
+Embed Area | AREA
 ------------ | -------------
 Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
