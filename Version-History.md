@@ -21,6 +21,7 @@
 - Added additional fields to botinfo
 - Added additional fields to userinfo
 - Added a configuration page to the wiki
+- Added a help command
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
