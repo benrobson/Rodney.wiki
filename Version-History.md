@@ -28,6 +28,7 @@
 - Fixed a critical issue where normal users can kick players using the kick command.
 - Added kickable and bannable to the userinfo command.
 - Started work on a mcstatus command.
+- Fixed errors with tempmute command.
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
