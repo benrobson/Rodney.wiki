@@ -31,6 +31,8 @@
 - Added kickable and bannable to the userinfo command.
 - Started work on a mcstatus command.
 - Fixed errors with tempmute command.
+- Added Discord Invite system
+- Added Swear Filter system
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
