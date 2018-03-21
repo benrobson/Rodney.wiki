@@ -3,6 +3,7 @@
 - Added ban to the Automatic Escalation System.
 - Removed embed colors for certain punishments in replacement for static colors.
 - Added static colors to the config file.
+- Added a notification in `#audit-log` channel for when messages are purged.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
