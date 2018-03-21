@@ -1,5 +1,6 @@
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
+- Added ban to the Automatic Escalation System.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
