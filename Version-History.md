@@ -8,8 +8,8 @@
 - Fixed the mcstatus command
 - Fixed a plural error in playing message.
 - Fixed an error that mentioned users avatar name couldn't be displayed in the embed title.
-- Added a `audit-log` notification event to the addrole command
-- Added a `audit-log` notification event to the removerole command
+- Added a `audit-log` notification event to the addrole command.
+- Added a `audit-log` notification event to the removerole command.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
