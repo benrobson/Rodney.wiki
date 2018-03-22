@@ -5,6 +5,8 @@
 - Added static colors to the config file.
 - Added a notification in `#audit-log` channel for when messages are purged.
 - Made true/false statements in commands like userinfo, use emojis.
+- Fixed the mcstatus command
+- Fixed a plural error in playing message.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
