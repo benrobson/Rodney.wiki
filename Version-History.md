@@ -7,6 +7,7 @@
 - Made true/false statements in commands like userinfo, use emojis.
 - Fixed the mcstatus command
 - Fixed a plural error in playing message.
+- Fixed an error that mentioned users avatar name couldn't be displayed in the embed title.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
