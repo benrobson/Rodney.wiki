@@ -13,6 +13,16 @@
 - Added the fields of who purged and how many messages were purged to the `audit-log` notification.
 - Added util with automated error embeds to be added.
 - Added errortimeout to config to be used with automated error embeds.
+- Added external embeds to the kick command.
+- Added external embeds to the ban command.
+- Added external embeds to the addrole command.
+- Added external embeds to the poll command.
+- Added external embeds to the avatar command.
+- Added external embeds to the purge command.
+- Added external embeds to the removerole command.
+- Added external embeds to the report command.
+- Added external embeds to the say command.
+- Added external embeds to the shortenurl command.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
