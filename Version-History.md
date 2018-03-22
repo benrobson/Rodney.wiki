@@ -11,6 +11,8 @@
 - Added a `audit-log` notification event to the addrole command.
 - Added a `audit-log` notification event to the removerole command.
 - Added the fields of who purged and how many messages were purged to the `audit-log` notification.
+- Added util with automated error embeds to be added.
+- Added errortimeout to config to be used with automated error embeds.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
