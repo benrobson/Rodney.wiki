@@ -23,6 +23,7 @@
 - Added external embeds to the report command.
 - Added external embeds to the say command.
 - Added external embeds to the shortenurl command.
+- Added a MIT Licence to the repo.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
