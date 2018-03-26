@@ -25,6 +25,8 @@
 - Added external embeds to the shortenurl command.
 - Added a MIT Licence to the repo.
 - Added external embeds to the tempmute command.
+- Created a restart command.
+- Added external embeds to the restart command.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
