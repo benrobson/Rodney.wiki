@@ -28,6 +28,8 @@
 - Created a restart command.
 - Added external embeds to the restart command.
 - Made tempmute also Mute the user in Voice Channels along with Text Channels.
+- Created a shutdown command.
+- Added a message delete detector which will send deleted messages to the `audit-log` channel.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
