@@ -30,7 +30,7 @@
 - Made tempmute also Mute the user in Voice Channels along with Text Channels.
 - Created a shutdown command.
 - Added a message delete detector which will send deleted messages to the `audit-log` channel.
-
+- Fixed up the guildMemberAdd & guildMemberRemove events to display usernames.
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
 - Change titles in embeds from .setDescription to .setTitle.
