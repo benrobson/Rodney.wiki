@@ -34,6 +34,7 @@
 - Fixed the avatar command not generating image.
 - Added fields to the userinfo command.
 - Added fields to the guildinfo command.
+- Added fields to the botinfo command.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
