@@ -35,6 +35,9 @@
 - Added fields to the userinfo command.
 - Added fields to the guildinfo command.
 - Added fields to the botinfo command.
+- Finally fixed display bot up-time in hours and minutes in botinfo.
+- Fixed command to allow userinfo to be mentionable for other users.
+- Fixed avatar command not generating users avatars.
 
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
