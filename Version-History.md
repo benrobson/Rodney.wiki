@@ -65,8 +65,7 @@
 - Added Swear Filter system.
 - Allow Discord Invite Detector to be toggleable via config.
 - Allow Swear Filter to be toggleable via config.
-- Created an Event Loader.
-- Created the ready event in the Event Loader.
+- Introduce a global wide error message system using a separate js file. 
 
 ### Beta Version 1 (bv.1)
 - Create the Bot Framework [Task 1.0]
