@@ -31,6 +31,10 @@
 - Created a shutdown command.
 - Added a message delete detector which will send deleted messages to the `audit-log` channel.
 - Fixed up the guildMemberAdd & guildMemberRemove events to display usernames.
+- Fixed the avatar command not generating image.
+- Added fields to the userinfo command.
+- Added fields to the guildinfo command.
+
 ### Beta Version 2 (bv.2)
 - Added a terminate command to allow owner to terminate an instance in a guild.
 - Change titles in embeds from .setDescription to .setTitle.
