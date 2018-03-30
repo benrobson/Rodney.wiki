@@ -1,3 +1,6 @@
+### Beta Version 4 (bv.4)
+- Removed duplicate fields and clean up fields in the botinfo command.
+
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
 - Added ban to the Automatic Escalation System.
