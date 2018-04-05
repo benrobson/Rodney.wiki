@@ -4,7 +4,7 @@
 - Cleaned up all arg fields.
 - An overall clean up in all embed fields have been done.
 - Renamed tempmute to mute.
-- Added a new mute command.
+- Added a new unmute command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
