@@ -1,5 +1,10 @@
 ### Beta Version 4 (bv.4)
 - Removed duplicate fields and clean up fields in the botinfo command.
+- Cleaned up all user mentionable fields.
+- Cleaned up all arg fields.
+- An overall clean up in all embed fields have been done.
+- Renamed tempmute to mute.
+- Added a new mute command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
