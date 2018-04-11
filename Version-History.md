@@ -6,6 +6,8 @@
 - Renamed tempmute to mute.
 - Added a new unmute command.
 - Added Nickname field to embed in the userinfo command.
+- Make an unmute command that cancels out a users tempmute.
+- **This Version History is slightly oudated**
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
