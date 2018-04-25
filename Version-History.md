@@ -8,6 +8,13 @@
 - Added Nickname field to embed in the userinfo command.
 - Make an unmute command that cancels out a users tempmute.
 - **This Version History is slightly oudated**
+- Fixed the channelCreate guild event.
+- Fixed the channelDelete guild event.
+- Made the channelCreate guild event toggleable via configuration file.
+- Made the channelDelete guild event toggleable via configuration file.
+- Made the messageDelete guild event toggleable via configuration file.
+- Made the guildMemberadd guild event toggleable via configuration file.
+- Made the guildMemberRemove guild event toggleable via configuration file.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
