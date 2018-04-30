@@ -7,14 +7,28 @@
 - Added a new unmute command.
 - Added Nickname field to embed in the userinfo command.
 - Make an unmute command that cancels out a users tempmute.
-- **This Version History is slightly oudated**
 - Fixed the channelCreate guild event.
 - Fixed the channelDelete guild event.
+- Made attempts to fix fortnite command.
+- Fixed fortnite command kind of (KD field is not correct).
 - Made the channelCreate guild event toggleable via configuration file.
 - Made the channelDelete guild event toggleable via configuration file.
 - Made the messageDelete guild event toggleable via configuration file.
 - Made the guildMemberadd guild event toggleable via configuration file.
 - Made the guildMemberRemove guild event toggleable via configuration file.
+- Created an event handler.
+- Added ready event to event handler.
+- Added guildMemberAdd to event handler.
+- Added guildMemberRemove to event handler.
+- Removed channelCreate guild event from being toggleable.
+- Removed channelDelete guild event from being toggleable.
+- Removed messageDelete guild event from being toggleable.
+- Removed guildMemberadd guild event from being toggleable.
+- Removed guildMemberRemove guild event from being toggleable.
+- Made the createdAt field more cleaner for channelCreate and channelDelete events.
+- Added message handler to event handler.
+- Moved Swear Filter and Discord Invite Detector to event handler with message handler.
+- Added messageDelete to the event handler.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
