@@ -36,6 +36,8 @@
 - Added lockdown command.
 - Added invite command (used for guild instant invites.
 - Renamed the command restart to reboot.
+- Fixed Channel delete should have a deleted at not created at field.
+- Added hastebin command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
