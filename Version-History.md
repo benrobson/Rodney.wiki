@@ -29,6 +29,13 @@
 - Added message handler to event handler.
 - Moved Swear Filter and Discord Invite Detector to event handler with message handler.
 - Added messageDelete to the event handler.
+- Removed message handler from event handler.
+- Added botinvite command.
+- Added tweet command.
+- Added an option to toggle tweet command.
+- Added lockdown command.
+- Added invite command (used for guild instant invites.
+- Renamed the command restart to reboot.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
