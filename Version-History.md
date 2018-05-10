@@ -38,6 +38,8 @@
 - Renamed the command restart to reboot.
 - Fixed Channel delete should have a deleted at not created at field.
 - Added hastebin command.
+- Added console messages to multiple commands and guild events.
+- Added mojangapi command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
