@@ -42,7 +42,8 @@
 - Added mojangapi command.
 - Removed hastebin command.
 - Removed shortenurl command.
-- Adding no API KEY detection for fortnite command.
+- Adding no API KEY detection for the fortnite command.
+- Adding no API KEY detection for the tweet command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
