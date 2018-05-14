@@ -32,7 +32,7 @@
 - Removed message handler from event handler.
 - Added botinvite command.
 - Added tweet command.
-- Added an option to toggle tweet command.
+- Added an option to toggle tweet command via configuration file.
 - Added lockdown command.
 - Added invite command (used for guild instant invites.
 - Renamed the command restart to reboot.
