@@ -40,6 +40,9 @@
 - Added hastebin command.
 - Added console messages to multiple commands and guild events.
 - Added mojangapi command.
+- Removed hastebin command.
+- Removed shortenurl command.
+- Adding no API KEY detection for fortnite command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
