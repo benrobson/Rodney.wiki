@@ -44,6 +44,10 @@
 - Removed shortenurl command.
 - Adding no API KEY detection for the fortnite command.
 - Adding no API KEY detection for the tweet command.
+- Removed warn command.
+- Removed warnlevel command.
+- Readded hastebin command.
+- Added meme command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
