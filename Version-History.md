@@ -34,7 +34,7 @@
 - Added tweet command.
 - Added an option to toggle tweet command via configuration file.
 - Added lockdown command.
-- Added invite command (used for guild instant invites.
+- Added invite command (used for guild instant invites).
 - Renamed the command restart to reboot.
 - Fixed Channel delete should have a deleted at not created at field.
 - Added hastebin command.
