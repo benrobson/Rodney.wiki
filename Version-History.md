@@ -48,6 +48,7 @@
 - Removed warnlevel command.
 - Readded hastebin command.
 - Added meme command.
+- Added Memory Usage field to botinfo command.
 
 ### Beta Version 3 (bv.3)
 - Display Bot uptime in minutes and seconds in botinfo.
